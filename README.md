@@ -1,2 +1,0 @@
-# QuoteSpace
-React Native 
